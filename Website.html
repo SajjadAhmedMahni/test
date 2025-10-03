@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TasteHub Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>TasteHub Restaurant</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="deals.html">Deals</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to TasteHub</h2>
+    <p>Delicious food made with love and served fresh daily.</p>
+    <a href="menu.html" class="btn">View Our Menu</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TasteHub Restaurant | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu - TasteHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Our Menu</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="deals.html">Deals</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="menu">
+    <h2>Starters</h2>
+    <ul>
+      <li>Spring Rolls - $5</li>
+      <li>Garlic Bread - $3</li>
+    </ul>
+
+    <h2>Main Course</h2>
+    <ul>
+      <li>Grilled Chicken - $12</li>
+      <li>Beef Steak - $15</li>
+    </ul>
+
+    <h2>Drinks</h2>
+    <ul>
+      <li>Mojito - $4</li>
+      <li>Cold Coffee - $3</li>
+    </ul>
+
+    <h2>Desserts</h2>
+    <ul>
+      <li>Chocolate Cake - $6</li>
+      <li>Ice Cream Sundae - $5</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TasteHub Restaurant</p>
+  </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Deals - TasteHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Special Deals</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="deals.html">Deals</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="deals">
+    <h2>Today’s Special Offers</h2>
+    <div class="deal-box">
+      <h3>Family Meal Combo</h3>
+      <p>2 Main Courses + 2 Starters + 4 Drinks for just $40</p>
+    </div>
+
+    <div class="deal-box">
+      <h3>Lunch Special</h3>
+      <p>Grilled Chicken + Drink + Dessert for $18</p>
+    </div>
+
+    <div class="deal-box">
+      <h3>Happy Hour</h3>
+      <p>Buy 1 Get 1 Free on all Drinks (5pm - 7pm)</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TasteHub Restaurant</p>
+  </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact - TasteHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Contact Us</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="deals.html">Deals</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="contact">
+    <h2>Get in Touch</h2>
+    <p>Phone: +123-456-7890</p>
+    <p>Email: info@tastehub.com</p>
+    <p>Address: 123 Main Street, Food City</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TasteHub Restaurant</p>
+  </footer>
+</body>
+</html>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fafafa;
+  color: #333;
+}
+
+header {
+  background: #d32f2f;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  background: url('restaurant.jpg') no-repeat center center/cover;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.5em;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: white;
+  color: #d32f2f;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.menu, .deals, .contact {
+  padding: 20px;
+}
+
+h2 {
+  color: #d32f2f;
+  margin-top: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  padding: 5px 0;
+  border-bottom: 1px solid #ccc;
+}
+
+.deal-box {
+  background: #fff0f0;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}

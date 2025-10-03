@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title><h2>"Student Record"</h2> 
+
+  </title>
+  <style>
+    /* Container makes table horizontally scrollable on small screens */
+    .table-container {
+      max-width: 900px;
+      margin: 32px auto;
+      padding: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+      border-radius: 10px;
+      background: #fff;
+      overflow-x: auto;
+    }
+
+    table.student-table {
+      width: 100%;
+      border-collapse: collapse; /* removes double borders */
+      min-width: 480px; /* ensure columns stay readable */
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    /* Outer border around the whole table */
+    table.student-table {
+      border: 2px solid #2b2b2b;
+      border-radius: 8px;
+      overflow: hidden; /* keep rounded corners */
+    }
+
+    /* Header styling */
+    table.student-table thead th {
+      background: #2b6cb0; /* header color */
+      color: #fff;
+      font-weight: 600;
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 2px solid rgba(255,255,255,0.12);
+    }
+
+    /* Cell borders and spacing */
+    table.student-table th,
+    table.student-table td {
+      border-right: 1px solid #cfcfcf; /* vertical cell separators */
+      padding: 10px 12px;
+    }
+
+    /* Remove extra right border on last cell */
+    table.student-table th:last-child,
+    table.student-table td:last-child {
+      border-right: none;
+    }
+
+    /* Row separators (horizontal) */
+    table.student-table tbody tr {
+      border-bottom: 1px solid #e6e6e6;
+    }
+
+    /* Zebra rows */
+    table.student-table tbody tr:nth-child(even) {
+      background: #fbfcfe;
+    }
+
+    /* Hover highlight for rows */
+    table.student-table tbody tr:hover {
+      background: #eef6ff;
+    }
+
+    /* Small caption */
+    .caption {
+      font-size: 0.95rem;
+      margin-bottom: 8px;
+      color: #333;
+    }
+
+    /* Responsive tweak for very small screens: stack label-like cells (optional) */
+    @media (max-width: 420px) {
+      table.student-table thead { display: none; }
+      table.student-table, table.student-table tbody, table.student-table tr, table.student-table td {
+        display: block;
+        width: 100%;
+      }
+      table.student-table tr { margin-bottom: 12px; border-bottom: 2px dashed #eee; padding-bottom: 8px; }
+      table.student-table td {
+        border-right: none;
+        padding-left: 45%;
+        position: relative;
+      }
+      /* Add label before each cell using data-label attribute (set in HTML below) */
+      table.student-table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 12px;
+        width: calc(45% - 24px);
+        font-weight: 600;
+        white-space: nowrap;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="table-container">
+    <div class="caption">Class list — Student records</div>
+
+    <table class="student-table" aria-describedby="student-records">
+      <thead>
+        <tr>
+          <th scope="col">Name</th>
+          <th scope="col">Age</th>
+          <th scope="col">Class</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <!-- Each td has a data-label to support the mobile "stack" layout -->
+        <tr>
+          <td data-label="Name">Aisha Khan</td>
+          <td data-label="Age">15</td>
+          <td data-label="Class">10-A</td>
+        </tr>
+        <tr>
+          <td data-label="Name">Bilal Ahmed</td>
+          <td data-label="Age">16</td>
+          <td data-label="Class">11-B</td>
+        </tr>
+        <tr>
+          <td data-label="Name">Fatima R.</td>
+          <td data-label="Age">14</td>
+          <td data-label="Class">9-C</td>
+        </tr>
+        <tr>
+          <td data-label="Name">Hamid Noor</td>
+          <td data-label="Age">17</td>
+          <td data-label="Class">12-A</td>
+        </tr>
+        <tr>
+          <td data-label="Name">Sara Iqbal</td>
+          <td data-label="Age">15</td>
+          <td data-label="Class">10-B</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

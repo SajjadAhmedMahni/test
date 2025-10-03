@@ -1,6 +1,0 @@
-﻿Build started at 1:01 pm...
-1>------ Build started: Project: TestingWithHabib, Configuration: Debug Any CPU ------
-1>Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
-1>TestingWithHabib -> C:\Users\Rajput Mahni\source\repos\TestingWithHabib\TestingWithHabib\bin\Debug\net8.0\TestingWithHabib.dll
-========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
-========== Build completed at 1:01 pm and took 13.256 seconds ==========

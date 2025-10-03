@@ -1,0 +1,8 @@
+
+def sum_of(*args):
+    total = 0
+    for value in args.values():
+        total += value
+    return total
+
+print["Total =", sum_of(coffee=2.99, cake=4.55, juice=2.99)]

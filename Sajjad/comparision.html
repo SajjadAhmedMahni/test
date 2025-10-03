@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Comparison (Flex)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background: #f8f9fc;
+    }
+
+    .comparison-container {
+      display: flex;
+      flex-direction: column;
+      border: 2px solid #2b6cb0;
+      border-radius: 10px;
+      overflow: hidden;
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    /* Each row */
+    .comparison-row {
+      display: flex;
+      border-bottom: 1px solid #ddd;
+    }
+
+    /* First column (attribute labels) */
+    .comparison-label {
+      flex: 1;
+      font-weight: bold;
+      background: #2b6cb0;
+      color: white;
+      padding: 12px;
+      text-align: left;
+    }
+
+    /* Student data columns */
+    .comparison-data {
+      flex: 1;
+      padding: 12px;
+      text-align: center;
+      border-left: 1px solid #ddd;
+    }
+
+    /* Header row styling */
+    .header .comparison-label {
+      background: #1a4f8b;
+    }
+
+    .header .comparison-data {
+      font-weight: bold;
+      background: #eaf2ff;
+    }
+
+    /* Alternate row coloring */
+    .comparison-row:nth-child(even) .comparison-data {
+      background: #f9f9f9;
+    }
+
+    /* Responsive stack on small screens */
+    @media (max-width: 600px) {
+      .comparison-row {
+        flex-direction: column;
+      }
+      .comparison-data {
+        border-left: none;
+        border-top: 1px solid #ddd;
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="comparison-container">
+    <!-- Header Row -->
+    <div class="comparison-row header">
+      <div class="comparison-label">Attribute</div>
+      <div class="comparison-data">Student 1</div>
+      <div class="comparison-data">Student 2</div>
+      <div class="comparison-data">Student 3</div>
+    </div>
+
+    <div class="comparison-row">
+      <div class="comparison-label">Name</div>
+      <div class="comparison-data">Aisha Khan</div>
+      <div class="comparison-data">Bilal Ahmed</div>
+      <div class="comparison-data">Fatima R.</div>
+    </div>
+
+    <div class="comparison-row">
+      <div class="comparison-label">Age</div>
+      <div class="comparison-data">15</div>
+      <div class="comparison-data">16</div>
+      <div class="comparison-data">14</div>
+    </div>
+
+    <div class="comparison-row">
+      <div class="comparison-label">Class</div>
+      <div class="comparison-data">10-A</div>
+      <div class="comparison-data">11-B</div>
+      <div class="comparison-data">9-C</div>
+    </div>
+
+    <div class="comparison-row">
+      <div class="comparison-label">Grade</div>
+      <div class="comparison-data">A</div>
+      <div class="comparison-data">B+</div>
+      <div class="comparison-data">A-</div>
+    </div>
+
+    <div class="comparison-row">
+      <div class="comparison-label">Attendance</div>
+      <div class="comparison-data">95%</div>
+      <div class="comparison-data">89%</div>
+      <div class="comparison-data">98%</div>
+    </div>
+  </div>
+
+</body>
+</html>
